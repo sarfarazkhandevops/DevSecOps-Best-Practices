@@ -1,0 +1,3 @@
+Git represents deleted lines with -.
+3. Fix it without changing the hook
+If your intention is to remove test.txt from the repository, you cannot make this particular deletion pass your current hook because it scans deleted lines too.
